@@ -522,7 +522,7 @@ function end(){
   const file=location.pathname.split('/').pop()||'index.html';
   app.innerHTML=`<div class="card"><div class="big">🏆</div><h1>${D.endTitle}</h1><p class="story">${D.endText}</p><div style="font-family:Jua;font-size:30px;margin:10px 0">⭐ ${tot} / ${max}</div>
   ${LV!=='hard'?`<a class="btn go" id="nextlv" href="${file}?lv=${LV==='easy'?'normal':'hard'}">다음 단계 ${LV==='easy'?'🟡 보통':'🔴 어려움'} 도전 →</a><br>`:''}
-  <a class="btn" href="index.html">🏠 게임 교실로</a><button class="btn ghost" id="again">처음부터 다시</button></div>`;
+  <a class="btn" href="index.html">🏠 방탈출 모음집으로</a><button class="btn ghost" id="again">처음부터 다시</button></div>`;
   $('#again').onclick=()=>{S=fresh();save();intro()};fanfare();confetti();
 }
 S.end?end():intro();
