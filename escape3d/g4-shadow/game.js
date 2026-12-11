@@ -65,7 +65,7 @@ const room2 = {
   build(c) {
     const { THREE, scene, M, box, at, faceTo, ctex, rnd, MD, byName, col, obj } = c;
     c.rectRoom({ hw: HW2, hd: HD2, h: H2, floor: woodTex(ctex, rnd, 10), wall: wallTex(ctex, rnd, '#1a1a2e', '#101020', '#3e2723'), ceil: 0x0a0a12 });
-    scene.add(new THREE.HemisphereLight(0x8890b0, 0x101010, .35)); scene.add(new THREE.AmbientLight(0x303040, .2));
+    scene.add(new THREE.HemisphereLight(0xb0b8d8, 0x302820, .75)); scene.add(new THREE.AmbientLight(0x505068, .35)); lampAt(c, HW2 - .5, HD2 - .5, 6);
     const door = makeDoor(c, -2.4, -HD2 + .06, -2.4, 0, false); obj('door', door.d, [-2.4, -HD2 + 1.1], '화살표 자물쇠 문');
     const back = makeDoor(c, 0, HD2 - .06, 0, 0, true); obj('back', back.d, [0, HD2 - 1.1], '분장실로 돌아가기');
     let sc = MD('shadowscreen'), cloth = null; if (sc) cloth = byName(sc, 'ss_cloth'); else { sc = new THREE.Group(); cloth = at(box(2.5, 1.6, .02, M(0xfff3e0)), 0, 1.45, 0); sc.add(cloth); }
