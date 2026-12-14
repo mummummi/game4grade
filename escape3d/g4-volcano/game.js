@@ -34,7 +34,7 @@ function helicopter(c) { const { THREE, M, box, cyl, sph, at } = c; const g = ne
 
 /* ===================== 방 1: 탐험 기지 ===================== */
 const room1 = {
-  id: 'base', name: '탐험 기지',
+  id: 'base', far: 600, name: '탐험 기지',
   bounds: { type: 'rect', hw: 8.6, hd: 5.6 },
   start: { x: 0, z: 4.4, yaw: 0 }, backStart: { x: -6.4, z: -4.2, yaw: Math.PI },
   bg: 0x1a1410, exposure: 1.15, models: [], decoys: ['window', 'map', 'bunk'],
@@ -125,7 +125,7 @@ const room1 = {
 
 /* ===================== 방 2: 화석 동굴 ===================== */
 const room2 = {
-  id: 'cave', name: '화석 동굴',
+  id: 'cave', far: 600, name: '화석 동굴',
   bounds: { type: 'rect', hw: 10.4, hd: 7.4 },
   start: { x: 9.0, z: 5.6, yaw: .7 }, backStart: { x: 9.0, z: 5.6, yaw: .7 },
   bg: 0x0a0808, exposure: 1.2, models: [], decoys: ['crystal', 'pool'],
@@ -219,7 +219,7 @@ const room2 = {
 /* ===================== 방 3: 화산 전망대 ===================== */
 const HPX = 4.6, HPZ = -3.6;
 const room3 = {
-  id: 'deck', name: '화산 전망대',
+  id: 'deck', far: 600, name: '화산 전망대',
   bounds: { type: 'rect', hw: 11.4, hd: 8.4 },
   start: { x: -9.6, z: 6.6, yaw: -.6 },
   bg: 0x8a9aa8, exposure: 1.05, models: [], decoys: ['scope', 'sign', 'bench'],
